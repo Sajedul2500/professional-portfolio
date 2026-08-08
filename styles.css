@@ -10,7 +10,7 @@ header {
 nav {
     display: flex;
     justify-content: space-between;
-    max-width: 600px;
+    max-width: 900px;
     margin: auto;
     padding: 12px 0;
 }
