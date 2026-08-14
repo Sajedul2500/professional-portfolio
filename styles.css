@@ -1,22 +1,73 @@
-* {
-    padding: 0;
-    margin: 0;
+body{
+    max-width: 1200px;
+    margin: auto;
 }
-
-header {
-    background-color: orangered;
+header{
+    background-color: #fff8f2;
 }
-
-nav {
+nav{
     display: flex;
     justify-content: space-between;
-    max-width: 900px;
-    margin: auto;
-    padding: 12px 0;
+    padding: 20px;
 }
 
-ul {
+nav section{
     display: flex;
+    margin: 20px 0;
     gap: 50px;
-    list-style: none;
+}
+
+.common-button{
+    color: #fff8f2;
+    background-color: #fd6e0a;
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.outline-button{
+    color: #fd6e0a;
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: #91908e;
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.hero-left{
+    justify-content: center;
+    margin: 20px;
+}
+
+.hero-left h3{
+    font-size: 20px;
+    font-weight: bold;
+    color: #4e4e4e;
+}
+
+.hero-left h1{
+    font-size: 50px;
+}
+
+.hero-left p{
+    color: #8a8988;
+}
+
+.hero-right img{
+    height: 400px;
 }
