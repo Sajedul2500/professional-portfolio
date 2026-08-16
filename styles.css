@@ -148,14 +148,68 @@ hr{
 
 .gallery{
     margin-top: 20px;
-    gap: 5px;
+    gap: 5px 10px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-auto-rows: 200px;
-    grid-template-areas: ;
+    grid-auto-rows: 150px;
+    grid-template-areas: 
+
+    "one two three"
+    "one two six"
+    "four two six"
+    "four five six";
 }
 
 .gallery img{
-    height: 200px;
-    width: 200px;
+    height: 100%;
+    width: 100%;
+}
+
+.box1{
+    grid-area: one;
+}
+
+.box2{
+    grid-area: two;
+}
+
+.box3{
+    grid-area: three;
+}
+
+.box4{
+    grid-area: four;
+}
+
+.box5{
+    grid-area: five;
+}
+
+.box6{
+    grid-area: six;
+}
+
+footer{
+    text-align: center;
+    align-items: center;
+    margin-top: 20px !important;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    gap: 15px;
+    background-color: #fff8f2;
+    height: 350px;
+}
+
+footer form{
+    padding: 20px;
+}
+
+footer form input, footer form textarea {
+    border: none;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 10px;
+    width: 100%;
+    
 }
