@@ -192,6 +192,7 @@ hr{
 footer{
     text-align: center;
     align-items: center;
+    padding: 20px;
     margin-top: 20px !important;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -211,5 +212,6 @@ footer form input, footer form textarea {
     padding: 8px 12px;
     border-radius: 10px;
     width: 100%;
+    margin-top: 5px;
     
 }
