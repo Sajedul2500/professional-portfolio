@@ -1,5 +1,5 @@
 body{
-    max-width: 1200px;
+    max-width: 1000px;
     margin: auto;
 }
 header{
@@ -29,7 +29,7 @@ nav section{
 
 .outline-button{
     color: #fd6e0a;
-    background-color: white;
+    background-color: none;
     padding: 5px;
     border-radius: 10px;
     border: 1px solid;
@@ -70,4 +70,38 @@ a{
 
 .hero-right img{
     height: 400px;
+}
+
+.about-me{
+    height: 350px;
+    background-color: #fff8f2;
+    align-items: center;
+    justify-items: center;
+}
+
+.about-me h2{
+    padding: 50px 100px;
+}
+
+.about-me p{
+    justify-content: center;
+    padding: 0 200px;
+}
+
+.personal-info{
+    display: flex;
+    gap: 70px;
+}
+
+.i-do{
+    background-color: #fff8f2;
+    justify-items: center;
+}
+
+.technology{
+    display: flex;
+}
+
+.i-do section{
+    background-color: white;
 }
